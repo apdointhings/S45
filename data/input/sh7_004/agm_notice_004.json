@@ -1,0 +1,23 @@
+{
+  "doc_id": "agm_notice_004",
+  "group_id": "sh7_004",
+  "file_name": "agm_notice_004.json",
+  "doc_type": "agm_notice",
+  "official_status": "internal_corporate_record",
+  "event_type": "notice_for_general_meeting",
+  "document_date": "2023-08-20",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "raw_text": "Notice is hereby given that the Annual General Meeting of members will be held on 12 September 2023 to approve the increase in authorised share capital and consequent alteration to the Memorandum of Association.",
+  "structured_fields": {
+    "meeting_type": "AGM",
+    "meeting_date": "2023-09-12",
+    "proposal_before": 3500000,
+    "proposal_after": 10000000
+  },
+  "links": [
+    "sh7_004",
+    "br_004",
+    "mgt14_004"
+  ]
+}

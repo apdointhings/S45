@@ -1,0 +1,37 @@
+{
+  "doc_id": "sh7_003",
+  "group_id": "sh7_003",
+  "file_name": "sh7_003.json",
+  "doc_type": "SH-7",
+  "official_status": "official_filing",
+  "event_type": "increase_authorised_share_capital",
+  "document_date": "2020-08-21",
+  "effective_date": "2020-08-21",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "roc": "ROC Mumbai",
+  "srn": "F38977104",
+  "raw_text": "FORM SH-7\nReturn of alteration in authorised share capital.\nThe company states that the authorised share capital is increased from Rs. 20,00,000 divided into 2,00,000 equity shares of Rs. 10 each to Rs. 35,00,000 divided into 3,50,000 equity shares of Rs. 10 each.",
+"structured_fields": {
+    "meeting_type": "EGM",
+    "authorised_capital_before": 2000000,
+    "authorised_capital_after": 3500000,
+    "share_class": "equity",
+    "face_value_per_share": 10,
+    "shares_before": 200000,
+    "shares_after": 350000,
+    "resolution_date": "2020-08-21",
+    "filing_date": "2020-08-28",
+    "supporting_documents": [
+      "br_003",
+      "egm_notice_003",
+      "egm_resolution_003"
+    ]
+},
+  "attachments": [
+    "br_003",
+    "egm_notice_003",
+    "egm_resolution_003"
+  ],
+  "planted_conflict": true
+}

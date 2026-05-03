@@ -1,0 +1,23 @@
+{
+  "doc_id": "egm_notice_001",
+  "group_id": "sh7_001",
+  "file_name": "egm_notice_001.json",
+  "doc_type": "egm_notice",
+  "official_status": "internal_corporate_record",
+  "event_type": "notice_for_share_capital_increase",
+  "document_date": "2016-06-05",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "raw_text": "Notice is hereby given that an Extraordinary General Meeting of the members of Asterion Foods Private Limited will be held on 10 June 2016 to consider and if thought fit, approve the increase in authorised share capital from Rs. 1,00,000 to Rs. 5,00,000.",
+  "structured_fields": {
+    "meeting_type": "EGM",
+    "meeting_date": "2016-06-10",
+    "proposal_before": 100000,
+    "proposal_after": 500000
+  },
+  "links": [
+    "sh7_001",
+    "br_001",
+    "moa_001"
+  ]
+}

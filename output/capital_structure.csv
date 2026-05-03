@@ -1,0 +1,5 @@
+date_of_shareholder_meeting,particulars_from,particulars_to,agm_egm,source_document,corroborated_by,confidence_score,conflicts_flags
+10/06/2016,"₹1,00,000 divided into 10,000 Equity Shares of ₹10 each","₹5,00,000 divided into 50,000 Equity Shares of ₹10 each",Board,sh7_001,"br_001, egm_notice_001, moa_001",0.85,None
+17/11/2016,"₹5,00,000 divided into 50,000 Equity Shares of ₹10 each","₹20,00,000 divided into 2,00,000 Equity Shares of ₹10 each",EGM,sh7_002,"br_002, egm_notice_002, egm_resolution_002",0.82,None
+21/08/2020,"₹20,00,000 divided into 2,00,000 Equity Shares of ₹10 each","₹35,00,000 divided into 3,50,000 Equity Shares of ₹10 each",EGM,sh7_003,"br_003, egm_notice_003, egm_resolution_003",0.7,"SH-7 states ₹3,500,000 but br_003 states ₹4,000,000"
+12/09/2023,"₹35,00,000 divided into 3,50,000 Equity Shares of ₹10 each","₹10,00,00,000 divided into 9,50,000 Equity Shares of ₹10 each and 50,000 Preference Shares of ₹10 each",Board,sh7_004,"br_004, agm_notice_004, mgt14_004",0.75,"SH-7 states ₹100,000,000 but br_004 states ₹10,000,000"

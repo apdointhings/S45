@@ -1,0 +1,22 @@
+{
+  "doc_id": "egm_resolution_002",
+  "group_id": "sh7_002",
+  "file_name": "egm_resolution_002.json",
+  "doc_type": "special_resolution",
+  "official_status": "internal_corporate_record",
+  "event_type": "approve_amendment_to_moa_and_capital_increase",
+  "document_date": "2016-11-17",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "raw_text": "The members approved the increase in authorised share capital from Rs. 5,00,000 to Rs. 20,00,000 and consequential amendment to the capital clause of the Memorandum of Association.",
+  "structured_fields": {
+    "approved_before": 500000,
+    "approved_after": 2000000,
+    "resolution_passed": true
+  },
+  "links": [
+    "sh7_002",
+    "br_002",
+    "egm_notice_002"
+  ]
+}

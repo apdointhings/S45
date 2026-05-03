@@ -1,0 +1,35 @@
+{
+  "doc_id": "sh7_001",
+  "group_id": "sh7_001",
+  "file_name": "sh7_001.json",
+  "doc_type": "SH-7",
+  "official_status": "official_filing",
+  "event_type": "increase_authorised_share_capital",
+  "document_date": "2016-06-10",
+  "effective_date": "2016-06-10",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "roc": "ROC Mumbai",
+  "srn": "F25789123",
+  "raw_text": "FORM SH-7\nReturn of alteration in authorised share capital.\nThe company increased its authorised share capital from Rs. 1,00,000 divided into 10,000 equity shares of Rs. 10 each to Rs. 5,00,000 divided into 50,000 equity shares of Rs. 10 each.\nBoard and shareholders approved the increase by ordinary resolution dated 10 June 2016.",
+  "structured_fields": {
+    "authorised_capital_before": 100000,
+    "authorised_capital_after": 500000,
+    "share_class": "equity",
+    "face_value_per_share": 10,
+    "shares_before": 10000,
+    "shares_after": 50000,
+    "resolution_date": "2016-06-10",
+    "filing_date": "2016-06-13",
+    "supporting_documents": [
+      "br_001",
+      "egm_notice_001",
+      "moa_001"
+    ]
+  },
+  "attachments": [
+    "br_001",
+    "egm_notice_001",
+    "moa_001"
+  ]
+}

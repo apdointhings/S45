@@ -1,0 +1,22 @@
+{
+  "doc_id": "mgt14_004",
+  "group_id": "sh7_004",
+  "file_name": "mgt14_004.json",
+  "doc_type": "mgt_14",
+  "official_status": "official_filing",
+  "event_type": "filing_of_special_resolution",
+  "document_date": "2023-09-18",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "raw_text": "Form MGT-14 filed for registration of special resolution passed at the AGM dated 12 September 2023 approving increase in authorised share capital from Rs. 35,00,000 to Rs. 1,00,00,000.",
+  "structured_fields": {
+    "resolution_date": "2023-09-12",
+    "filed_resolution": true,
+    "authorised_capital_after": 10000000
+  },
+  "links": [
+    "sh7_004",
+    "br_004",
+    "agm_notice_004"
+  ]
+}

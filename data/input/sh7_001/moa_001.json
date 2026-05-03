@@ -1,0 +1,23 @@
+{
+  "doc_id": "moa_001",
+  "group_id": "sh7_001",
+  "file_name": "moa_001.json",
+  "doc_type": "moa_amendment",
+  "official_status": "internal_corporate_record",
+  "event_type": "amendment_to_capital_clause",
+  "document_date": "2016-06-10",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "raw_text": "The authorised share capital clause in the Memorandum of Association shall stand substituted to read: 'The Authorised Share Capital of the Company is Rs. 5,00,000 divided into 50,000 equity shares of Rs. 10 each.'",
+  "structured_fields": {
+    "clause_type": "capital_clause",
+    "authorised_capital_after": 500000,
+    "shares_after": 50000,
+    "face_value_per_share": 10
+  },
+  "links": [
+    "sh7_001",
+    "br_001",
+    "egm_notice_001"
+  ]
+}

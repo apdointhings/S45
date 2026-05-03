@@ -1,0 +1,390 @@
+[
+  {
+    "row_source": "sh7_001",
+    "all_fields": {
+      "resolution_date": {
+        "value": "10/06/2016",
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "meeting_type": {
+        "value": "Board",
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "resolution_type": {
+        "value": "Ordinary",
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "capital_before_total_inr": {
+        "value": 100000,
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "capital_after_total_inr": {
+        "value": 500000,
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "capital_before_equity_count": {
+        "value": 10000,
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "capital_after_equity_count": {
+        "value": 50000,
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "capital_before_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "capital_after_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "capital_before_preference_count": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_001"
+      },
+      "capital_after_preference_count": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_001"
+      },
+      "capital_before_preference_face_value_inr": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_001"
+      },
+      "capital_after_preference_face_value_inr": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_001"
+      },
+      "filing_srn": {
+        "value": "F25789123",
+        "flag": null,
+        "source_document": "sh7_001"
+      },
+      "signatory_name": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_001"
+      },
+      "signatory_din": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_001"
+      }
+    },
+    "conflicts": [],
+    "confidence": 0.85,
+    "attachments_checked": [
+      "br_001",
+      "egm_notice_001",
+      "moa_001"
+    ]
+  },
+  {
+    "row_source": "sh7_002",
+    "all_fields": {
+      "resolution_date": {
+        "value": "17/11/2016",
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "meeting_type": {
+        "value": "EGM",
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "resolution_type": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_002"
+      },
+      "capital_before_total_inr": {
+        "value": 500000,
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "capital_after_total_inr": {
+        "value": 2000000,
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "capital_before_equity_count": {
+        "value": 50000,
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "capital_after_equity_count": {
+        "value": 200000,
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "capital_before_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "capital_after_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "capital_before_preference_count": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_002"
+      },
+      "capital_after_preference_count": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_002"
+      },
+      "capital_before_preference_face_value_inr": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_002"
+      },
+      "capital_after_preference_face_value_inr": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_002"
+      },
+      "filing_srn": {
+        "value": "F27440211",
+        "flag": null,
+        "source_document": "sh7_002"
+      },
+      "signatory_name": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_002"
+      },
+      "signatory_din": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_002"
+      }
+    },
+    "conflicts": [],
+    "confidence": 0.82,
+    "attachments_checked": [
+      "br_002",
+      "egm_notice_002",
+      "egm_resolution_002"
+    ]
+  },
+  {
+    "row_source": "sh7_003",
+    "all_fields": {
+      "resolution_date": {
+        "value": "21/08/2020",
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "meeting_type": {
+        "value": "EGM",
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "resolution_type": {
+        "value": "Ordinary",
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "capital_before_total_inr": {
+        "value": 2000000,
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "capital_after_total_inr": {
+        "value": 3500000,
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "capital_before_equity_count": {
+        "value": 200000,
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "capital_after_equity_count": {
+        "value": 350000,
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "capital_before_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "capital_after_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "capital_before_preference_count": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_003"
+      },
+      "capital_after_preference_count": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_003"
+      },
+      "capital_before_preference_face_value_inr": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_003"
+      },
+      "capital_after_preference_face_value_inr": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_003"
+      },
+      "filing_srn": {
+        "value": "F38977104",
+        "flag": null,
+        "source_document": "sh7_003"
+      },
+      "signatory_name": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_003"
+      },
+      "signatory_din": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_003"
+      }
+    },
+    "conflicts": [
+      {
+        "conflict_type": "CAPITAL_MISMATCH",
+        "field": "capital_after_total_inr",
+        "sh7_value": 3500000,
+        "attachment_value": 4000000,
+        "attachment_doc": "br_003",
+        "severity": "HIGH",
+        "message": "SH-7 states ₹3,500,000 but br_003 states ₹4,000,000"
+      }
+    ],
+    "confidence": 0.7,
+    "attachments_checked": [
+      "br_003",
+      "egm_notice_003",
+      "egm_resolution_003"
+    ]
+  },
+  {
+    "row_source": "sh7_004",
+    "all_fields": {
+      "resolution_date": {
+        "value": "12/09/2023",
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "meeting_type": {
+        "value": "Board",
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "resolution_type": {
+        "value": "Ordinary",
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_before_total_inr": {
+        "value": 3500000,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_after_total_inr": {
+        "value": 100000000,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_before_equity_count": {
+        "value": 350000,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_after_equity_count": {
+        "value": 950000,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_before_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_after_equity_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_before_preference_count": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_004"
+      },
+      "capital_after_preference_count": {
+        "value": 50000,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "capital_before_preference_face_value_inr": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_004"
+      },
+      "capital_after_preference_face_value_inr": {
+        "value": 10,
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "filing_srn": {
+        "value": "F51290377",
+        "flag": null,
+        "source_document": "sh7_004"
+      },
+      "signatory_name": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_004"
+      },
+      "signatory_din": {
+        "value": null,
+        "flag": "NOT_FOUND_IN_DOCUMENT",
+        "source_document": "sh7_004"
+      }
+    },
+    "conflicts": [
+      {
+        "conflict_type": "CAPITAL_MISMATCH",
+        "field": "capital_after_total_inr",
+        "sh7_value": 100000000,
+        "attachment_value": 10000000,
+        "attachment_doc": "br_004",
+        "severity": "HIGH",
+        "message": "SH-7 states ₹100,000,000 but br_004 states ₹10,000,000"
+      }
+    ],
+    "confidence": 0.75,
+    "attachments_checked": [
+      "br_004",
+      "agm_notice_004",
+      "mgt14_004"
+    ]
+  }
+]

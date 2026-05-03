@@ -1,0 +1,27 @@
+{
+  "doc_id": "br_003",
+  "group_id": "sh7_003",
+  "file_name": "br_003.json",
+  "doc_type": "board_resolution",
+  "official_status": "internal_corporate_record",
+  "event_type": "approve_increase_authorised_share_capital",
+  "document_date": "2020-08-21",
+  "company_name": "Asterion Foods Private Limited",
+  "cin": "U15490MH2014PTC258901",
+  "related_srn": "F38977104",
+  "raw_text": "Certified True Copy of the Resolution passed at the meeting of the Board of Directors held on 21 August 2020.\nRESOLVED THAT the authorised share capital of the Company be increased from Rs. 20,00,000 divided into 2,00,000 equity shares of Rs. 10 each to Rs. 40,00,000 divided into 4,00,000 equity shares of Rs. 10 each.",
+  "structured_fields": {
+    "authorised_capital_before": 2000000,
+    "authorised_capital_after": 4000000,
+    "face_value_per_share": 10,
+    "shares_before": 200000,
+    "shares_after": 400000,
+    "resolution_type": "board_resolution"
+  },
+  "links": [
+    "sh7_003",
+    "egm_notice_003",
+    "egm_resolution_003"
+  ],
+  "conflict_note": "Conflicts with SH-7 and EGM resolution on final authorised capital."
+}
